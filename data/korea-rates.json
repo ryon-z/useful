@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-06T23:58:55.003Z",
+  "updatedAt": "2026-12-08T05:59:48.966Z",
   "status": "live_fss_api",
   "topDeposits": [
+    {
+      "bankName": "부산은행",
+      "productName": "더(The) 특판 정기예금",
+      "termMonths": 12,
+      "baseRate": 2.1,
+      "maxRate": 4.2,
+      "joinWay": "인터넷,스마트폰"
+    },
     {
       "bankName": "한국스탠다드차타드은행",
       "productName": "e-그린세이브예금",
@@ -11,19 +19,19 @@
       "joinWay": "인터넷,스마트폰"
     },
     {
+      "bankName": "부산은행",
+      "productName": "더(The) 레벨업 정기예금",
+      "termMonths": 12,
+      "baseRate": 2.65,
+      "maxRate": 4.15,
+      "joinWay": "스마트폰"
+    },
+    {
       "bankName": "수협은행",
       "productName": "Sh첫만남우대예금",
       "termMonths": 12,
       "baseRate": 3.06,
       "maxRate": 4.11,
-      "joinWay": "인터넷,스마트폰"
-    },
-    {
-      "bankName": "부산은행",
-      "productName": "더(The) 특판 정기예금",
-      "termMonths": 12,
-      "baseRate": 2.1,
-      "maxRate": 4.1,
       "joinWay": "인터넷,스마트폰"
     },
     {
@@ -40,14 +48,6 @@
       "termMonths": 12,
       "baseRate": 2.55,
       "maxRate": 4.1,
-      "joinWay": "스마트폰"
-    },
-    {
-      "bankName": "부산은행",
-      "productName": "더(The) 레벨업 정기예금",
-      "termMonths": 12,
-      "baseRate": 2.65,
-      "maxRate": 4.05,
       "joinWay": "스마트폰"
     },
     {
