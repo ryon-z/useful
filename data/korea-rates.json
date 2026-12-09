@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:59:48.966Z",
+  "updatedAt": "2026-12-09T03:24:34.543Z",
   "status": "live_fss_api",
   "topDeposits": [
     {
@@ -7,6 +7,14 @@
       "productName": "더(The) 특판 정기예금",
       "termMonths": 12,
       "baseRate": 2.1,
+      "maxRate": 4.2,
+      "joinWay": "인터넷,스마트폰"
+    },
+    {
+      "bankName": "전북은행",
+      "productName": "JB 123 정기예금\n (만기일시지급식)",
+      "termMonths": 12,
+      "baseRate": 3.6,
       "maxRate": 4.2,
       "joinWay": "인터넷,스마트폰"
     },
@@ -35,14 +43,6 @@
       "joinWay": "인터넷,스마트폰"
     },
     {
-      "bankName": "전북은행",
-      "productName": "JB 123 정기예금\n (만기일시지급식)",
-      "termMonths": 12,
-      "baseRate": 3.5,
-      "maxRate": 4.1,
-      "joinWay": "인터넷,스마트폰"
-    },
-    {
       "bankName": "경남은행",
       "productName": "The든든예금(시즌2)",
       "termMonths": 12,
@@ -59,28 +59,28 @@
       "joinWay": "영업점,인터넷,스마트폰"
     },
     {
+      "bankName": "전북은행",
+      "productName": "JB 다이렉트예금통장\n(만기일시지급식)",
+      "termMonths": 12,
+      "baseRate": 4.03,
+      "maxRate": 4.03,
+      "joinWay": "인터넷,스마트폰"
+    },
+    {
+      "bankName": "전북은행",
+      "productName": "JB 다이렉트(자유만기) 예금",
+      "termMonths": 12,
+      "baseRate": 4.03,
+      "maxRate": 4.03,
+      "joinWay": "스마트폰"
+    },
+    {
       "bankName": "수협은행",
       "productName": "Sh해양플라스틱Zero!예금\n(만기일시지급식)",
       "termMonths": 12,
       "baseRate": 3.56,
       "maxRate": 4.01,
       "joinWay": "영업점,인터넷,스마트폰"
-    },
-    {
-      "bankName": "경남은행",
-      "productName": "The파트너예금",
-      "termMonths": 12,
-      "baseRate": 3.6,
-      "maxRate": 4,
-      "joinWay": "스마트폰"
-    },
-    {
-      "bankName": "전북은행",
-      "productName": "JB 다이렉트예금통장\n(만기일시지급식)",
-      "termMonths": 12,
-      "baseRate": 3.98,
-      "maxRate": 3.98,
-      "joinWay": "인터넷,스마트폰"
     }
   ]
 }
