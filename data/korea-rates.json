@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-14T07:27:24.646Z",
+  "updatedAt": "2026-12-15T13:45:05.220Z",
   "status": "live_fss_api",
   "topDeposits": [
+    {
+      "bankName": "한국스탠다드차타드은행",
+      "productName": "e-그린세이브예금",
+      "termMonths": 12,
+      "baseRate": 4.05,
+      "maxRate": 4.25,
+      "joinWay": "인터넷,스마트폰"
+    },
     {
       "bankName": "부산은행",
       "productName": "더(The) 특판 정기예금",
@@ -16,14 +24,6 @@
       "termMonths": 12,
       "baseRate": 3.6,
       "maxRate": 4.2,
-      "joinWay": "인터넷,스마트폰"
-    },
-    {
-      "bankName": "한국스탠다드차타드은행",
-      "productName": "e-그린세이브예금",
-      "termMonths": 12,
-      "baseRate": 3.95,
-      "maxRate": 4.15,
       "joinWay": "인터넷,스마트폰"
     },
     {
