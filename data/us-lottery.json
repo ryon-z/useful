@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-16T23:50:05.449Z",
+  "updatedAt": "2026-12-17T21:52:25.650Z",
   "powerball": [
+    {
+      "drawDate": "2026-12-16",
+      "winningNumbers": [
+        1,
+        12,
+        15,
+        28,
+        67
+      ],
+      "powerball": 16,
+      "multiplier": "2"
+    },
     {
       "drawDate": "2026-12-14",
       "winningNumbers": [
@@ -108,18 +120,6 @@
       ],
       "powerball": 12,
       "multiplier": "3"
-    },
-    {
-      "drawDate": "2026-11-23",
-      "winningNumbers": [
-        7,
-        9,
-        27,
-        40,
-        58
-      ],
-      "powerball": 19,
-      "multiplier": "2"
     }
   ],
   "megaMillions": [

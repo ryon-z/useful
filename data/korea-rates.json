@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:50:06.672Z",
+  "updatedAt": "2026-12-17T21:52:26.989Z",
   "status": "live_fss_api",
   "topDeposits": [
     {
@@ -27,6 +27,14 @@
       "joinWay": "인터넷,스마트폰"
     },
     {
+      "bankName": "수협은행",
+      "productName": "Sh첫만남우대예금",
+      "termMonths": 12,
+      "baseRate": 3.11,
+      "maxRate": 4.16,
+      "joinWay": "인터넷,스마트폰"
+    },
+    {
       "bankName": "부산은행",
       "productName": "더(The) 레벨업 정기예금",
       "termMonths": 12,
@@ -35,20 +43,20 @@
       "joinWay": "스마트폰"
     },
     {
-      "bankName": "수협은행",
-      "productName": "Sh첫만남우대예금",
-      "termMonths": 12,
-      "baseRate": 3.06,
-      "maxRate": 4.11,
-      "joinWay": "인터넷,스마트폰"
-    },
-    {
       "bankName": "경남은행",
       "productName": "The든든예금(시즌2)",
       "termMonths": 12,
       "baseRate": 2.55,
       "maxRate": 4.1,
       "joinWay": "스마트폰"
+    },
+    {
+      "bankName": "수협은행",
+      "productName": "Sh해양플라스틱Zero!예금\n(만기일시지급식)",
+      "termMonths": 12,
+      "baseRate": 3.61,
+      "maxRate": 4.06,
+      "joinWay": "영업점,인터넷,스마트폰"
     },
     {
       "bankName": "제주은행",
@@ -73,14 +81,6 @@
       "baseRate": 4.03,
       "maxRate": 4.03,
       "joinWay": "스마트폰"
-    },
-    {
-      "bankName": "수협은행",
-      "productName": "Sh해양플라스틱Zero!예금\n(만기일시지급식)",
-      "termMonths": 12,
-      "baseRate": 3.56,
-      "maxRate": 4.01,
-      "joinWay": "영업점,인터넷,스마트폰"
     }
   ]
 }
