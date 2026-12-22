@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:12:41.485Z",
+  "updatedAt": "2026-12-22T00:10:15.924Z",
   "status": "live_fss_api",
   "topDeposits": [
     {
@@ -43,6 +43,14 @@
       "joinWay": "스마트폰"
     },
     {
+      "bankName": "제주은행",
+      "productName": "J정기예금\n(만기지급식)",
+      "termMonths": 12,
+      "baseRate": 2,
+      "maxRate": 4.15,
+      "joinWay": "영업점,인터넷,스마트폰"
+    },
+    {
       "bankName": "경남은행",
       "productName": "The든든예금(시즌2)",
       "termMonths": 12,
@@ -56,14 +64,6 @@
       "termMonths": 12,
       "baseRate": 3.61,
       "maxRate": 4.06,
-      "joinWay": "영업점,인터넷,스마트폰"
-    },
-    {
-      "bankName": "제주은행",
-      "productName": "J정기예금\n(만기지급식)",
-      "termMonths": 12,
-      "baseRate": 2,
-      "maxRate": 4.05,
       "joinWay": "영업점,인터넷,스마트폰"
     },
     {
