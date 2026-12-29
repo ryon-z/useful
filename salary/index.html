@@ -90,7 +90,7 @@
             "name": "2027년 4대보험 요율은 어떻게 계산되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "근로자 부담 기준으로 국민연금 5%(월 최대 상한 329,500원), 건강보험 3.595%, 장기요양보험은 건강보험료의 약 13.9%, 고용보험은 0.9%가 적용됩니다."
+              "text": "근로자 부담 기준으로 국민연금 5%(월 최대 상한 329,500원), 건강보험 3.595%, 장기요양보험은 건강보험료의 약 13.9%, 고용보험은 1.0%가 적용됩니다."
             }
           },
           {
@@ -496,7 +496,7 @@
               <span>예상 월 실수령액 (통장 입금액)</span>
             </span>
             <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 font-bold" id="res-badge-ratio">
-              실수령 85.5%
+              실수령 85.4%
             </span>
           </div>
 
@@ -504,18 +504,18 @@
             <div class="flex items-baseline gap-2">
               <h2 id="res-net-korean" class="text-3xl sm:text-5xl font-black text-white tracking-tight">356만 원</h2>
             </div>
-            <p id="res-net-exact" class="text-sm font-bold text-emerald-400 font-mono">(월 3,560,546원)</p>
+            <p id="res-net-exact" class="text-sm font-bold text-emerald-400 font-mono">(월 3,556,576원)</p>
           </div>
 
           <!-- 실수령액 vs 공제액 프로그레스 바 -->
           <div class="space-y-1.5 pt-1">
             <div class="h-3 rounded-full bg-slate-800 overflow-hidden flex">
-              <div id="bar-net" class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300" style="width: 85.5%"></div>
-              <div id="bar-deduction" class="h-full bg-rose-500 transition-all duration-300" style="width: 14.5%"></div>
+              <div id="bar-net" class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300" style="width: 85.4%"></div>
+              <div id="bar-deduction" class="h-full bg-rose-500 transition-all duration-300" style="width: 14.6%"></div>
             </div>
             <div class="flex justify-between text-[11px] font-bold text-slate-400">
-              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>실수령액: <span id="bar-net-txt" class="text-white">85.5%</span></span>
-              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-rose-500"></span>총 공제액: <span id="bar-deduct-txt" class="text-rose-400">14.5%</span></span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>실수령액: <span id="bar-net-txt" class="text-white">85.4%</span></span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-rose-500"></span>총 공제액: <span id="bar-deduct-txt" class="text-rose-400">14.6%</span></span>
             </div>
           </div>
 
@@ -527,11 +527,11 @@
             </div>
             <div class="bg-slate-950/70 p-3 rounded-2xl border border-slate-800">
               <div class="text-rose-400 font-medium">월 총 공제액</div>
-              <div id="res-total-deduction" class="text-rose-400 font-mono font-bold text-sm sm:text-base mt-1">-606,120원</div>
+              <div id="res-total-deduction" class="text-rose-400 font-mono font-bold text-sm sm:text-base mt-1">-610,090원</div>
             </div>
             <div class="bg-slate-950/70 p-3 rounded-2xl border border-slate-800 col-span-2 sm:col-span-1">
               <div class="text-emerald-400 font-medium">연간 총 실수령액</div>
-              <div id="res-annual-net" class="text-emerald-300 font-mono font-bold text-sm sm:text-base mt-1">42,726,552원</div>
+              <div id="res-annual-net" class="text-emerald-300 font-mono font-bold text-sm sm:text-base mt-1">42,678,912원</div>
             </div>
           </div>
 
@@ -556,7 +556,7 @@
               <i class="fa-solid fa-list-check text-emerald-400"></i>
               <h3 class="font-bold text-base text-white">월 공제액 상세 명세서</h3>
             </div>
-            <span class="text-xs text-slate-400 font-mono" id="res-deduct-ratio-badge">총 공제율 14.5%</span>
+            <span class="text-xs text-slate-400 font-mono" id="res-deduct-ratio-badge">총 공제율 14.6%</span>
           </div>
 
           <div class="divide-y divide-slate-800/80 text-xs sm:text-sm">
@@ -598,11 +598,11 @@
               <div class="space-y-0.5">
                 <div class="font-bold text-white flex items-center gap-1.5">
                   <span>고용보험</span>
-                  <span class="text-[10px] text-slate-400 font-normal">(0.9%)</span>
+                  <span class="text-[10px] text-slate-400 font-normal">(1.0%)</span>
                 </div>
                 <div class="text-[11px] text-slate-400">실업급여 재원 근로자 부담분</div>
               </div>
-              <span id="deduct-employment" class="font-mono font-bold text-slate-200">35,690원</span>
+              <span id="deduct-employment" class="font-mono font-bold text-slate-200">39,660원</span>
             </div>
 
             <!-- 세금 그룹 -->
@@ -679,7 +679,7 @@
           <div>• <strong>국민연금</strong> = 과세대상월액 × 5% (월 상한 6,590,000원 기준 최대 329,500원)</div>
           <div>• <strong>건강보험</strong> = 과세대상월액 × 3.595%</div>
           <div>• <strong>장기요양보험</strong> = 건강보험료 × 약 13.9%</div>
-          <div>• <strong>고용보험</strong> = 과세대상월액 × 0.9%</div>
+          <div>• <strong>고용보험</strong> = 과세대상월액 × 1.0%</div>
           <div>• <strong>근로소득세</strong> = 국세청 근로소득 간이세액표 (부양가족수 및 자녀세액공제 반영)</div>
           <div>• <strong>지방소득세</strong> = 근로소득세 × 10%</div>
         </div>
@@ -716,7 +716,7 @@
           </div>
           <h4 class="font-bold text-white text-sm">연봉 1억 원 (1인 가구)</h4>
           <p class="text-xs text-slate-400 leading-relaxed">
-            월 세전 급여 833만 원에서 국민연금 상한액 도달 및 누진세율이 적용되어 월 공제액이 182만 원에 달하며, <strong>월 실수령액은 약 651만 원</strong>입니다.
+            월 세전 급여 833만 원에서 국민연금 상한액 도달 및 누진세율이 적용되어 월 공제액이 183만 원에 달하며, <strong>월 실수령액은 약 650만 원</strong>입니다.
           </p>
         </div>
       </section>
@@ -766,7 +766,7 @@
               <span class="text-teal-400">고용보험 (Employment Insurance)</span>
             </div>
             <p class="text-slate-400 leading-relaxed">
-              • <strong>근로자 부담 요율</strong>: 과세 급여의 <strong>0.9%</strong> (회사 1.15%~1.75% 차등 부담)<br>
+              • <strong>근로자 부담 요율</strong>: 과세 급여의 <strong>1.0%</strong> (회사 1.25%~1.85% 차등 부담)<br>
               • 실직 시 지급되는 <strong>구직급여(실업급여)</strong> 및 육아휴직 급여, 출산전후휴가 급여의 기본 재원
             </p>
           </div>

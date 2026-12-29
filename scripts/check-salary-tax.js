@@ -33,6 +33,6 @@ for (const [pay, extra] of [[14000000, 1397000], [28000000, 6610600], [30000000,
 assert.strictEqual(computeWithholdingTax(3500000, 4, 2), 3510);
 assert.strictEqual(computeWithholdingTax(2000000, 4, 2), 0);
 assert.strictEqual(computeSalaryDetails(0, 200000, 1, 0).monthlyIncomeTax, 0);
-// 10원 미만 절사 부동소수점 오차: 300만 원 × 0.9% = 27,000원
-assert.strictEqual(computeSalaryDetails(36000000, 0, 1, 0).employmentInsurance, 27000);
+// 10원 미만 절사 부동소수점 오차: 300만 원 × 1.0% = 30,000원
+assert.strictEqual(computeSalaryDetails(36000000, 0, 1, 0).employmentInsurance, 30000);
 console.log('check-salary-tax: OK');

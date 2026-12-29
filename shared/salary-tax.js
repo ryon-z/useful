@@ -20,8 +20,8 @@ function computeSalaryDetails(annualGross, nonTaxMonthly, familyCount, childCoun
   // 3. 장기요양 (2027 소득 대비 0.9994% = 건보료의 약 13.90%)
   const longTermCare = floorTo10(healthInsurance * 0.139);
 
-  // 4. 고용보험 (0.9%, 1.0% 인상안은 2026-12-29 기준 미공포)
-  const employmentInsurance = floorTo10(taxableMonthly * 0.009);
+  // 4. 고용보험 (2027 근로자 1.0%, 2026-12-29 국무회의 의결)
+  const employmentInsurance = floorTo10(taxableMonthly * 0.01);
 
   // 5. 근로소득세 (국세청 근로소득 간이세액표)
   const monthlyIncomeTax = computeWithholdingTax(taxableMonthly, familyCount, childCount);
