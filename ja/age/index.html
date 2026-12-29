@@ -17,8 +17,8 @@
   
   <!-- SEO 最適化メタタグ -->
   <title>西暦・和暦・年齢早見表 - 満年齢＆履歴書学歴早生まれ計算機 | GoModo</title>
-  <meta name="description" content="2026年（令和8年）最新版！生年月日から西暦・和暦（令和・平成・昭和・大正）相互変換、満年齢、数え年、干支を瞬時計算。履歴書にそのまま書ける入学・卒業年度の学歴早見表（4月1日早生まれ対応）。">
-  <meta name="keywords" content="令和8年 西暦 何年, 履歴書 入学卒業 早見表 早生まれ, 西暦和暦変換, 年齢早見表, 満年齢計算, 履歴書学歴計算, 2026年年齢早見表, GoModo">
+  <meta name="description" content="2026年（令和8年）・2027年（令和9年）対応！生年月日から西暦・和暦（令和・平成・昭和・大正）相互変換、満年齢、数え年、干支を瞬時計算。履歴書にそのまま書ける入学・卒業年度の学歴早見表（4月1日早生まれ対応）。">
+  <meta name="keywords" content="令和8年 西暦 何年, 令和9年 西暦 何年, 履歴書 入学卒業 早見表 早生まれ, 西暦和暦変換, 年齢早見表, 満年齢計算, 履歴書学歴計算, 年齢早見表 2027年, GoModo">
   <meta name="author" content="GoModo">
   <link rel="canonical" href="https://www.gomodo.cloud/ja/age/">
 
@@ -43,7 +43,7 @@
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="2026年（令和8年）西暦・和暦・年齢早見表 & 履歴書計算機">
+  <meta name="twitter:title" content="西暦・和暦・年齢早見表 & 履歴書計算機">
   <meta name="twitter:description" content="西暦・和暦相互変換、満年齢、履歴書入学・卒業年度早見表（早生まれ対応）">
   <meta name="twitter:image" content="https://www.gomodo.cloud/og-image.png">
 
@@ -93,10 +93,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "2026年は令和何年ですか？",
+            "name": "2026年・2027年は令和何年ですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026年は「令和8年」です。令和は2019年5月1日から始まったため、西暦から2018を引くことで令和の年数を計算できます（2026 - 2018 = 8）。"
+              "text": "2026年は「令和8年」、2027年は「令和9年」です。令和は2019年5月1日から始まったため、西暦から2018を引くことで令和の年数を計算できます（2027 - 2018 = 9）。"
             }
           },
           {
@@ -253,7 +253,7 @@
         <!-- /SHARED:TOOL_DROPDOWN -->
 
         <!-- 共有ボタン -->
-        <button type="button" onclick="openShareModal({ title: '2026年（令和8年）西暦・和暦・年齢早見表 & 履歴書計算機 | GoModo', text: '西暦・和暦の相互変換、満年齢、干支、履歴書用学歴早見表を瞬時に算出', url: window.location.href })" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-sky-400 border border-slate-700/80 flex items-center justify-center transition active:scale-95 shadow-sm flex-shrink-0" title="このツールを共有する" aria-label="共有">
+        <button type="button" onclick="openShareModal({ title: '西暦・和暦・年齢早見表 & 履歴書計算機 | GoModo', text: '西暦・和暦の相互変換、満年齢、干支、履歴書用学歴早見表を瞬時に算出', url: window.location.href })" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-sky-400 border border-slate-700/80 flex items-center justify-center transition active:scale-95 shadow-sm flex-shrink-0" title="このツールを共有する" aria-label="共有">
           <i class="fa-solid fa-share-nodes text-xs sm:text-sm"></i>
         </button>
 
@@ -273,7 +273,7 @@
     <div class="text-center space-y-2.5">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-bold">
         <i class="fa-solid fa-calendar-check"></i>
-        <span>令和・平成・昭和・大正 対応 / 2026年（令和8年）最新版</span>
+        <span>令和・平成・昭和・大正 対応 / 最新版</span>
       </div>
       <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
         西暦・和暦・年齢早見表 <span class="bg-gradient-to-r from-sky-400 to-cyan-300 bg-clip-text text-transparent">&amp; 履歴書計算機</span>
@@ -328,7 +328,7 @@
               <!-- 年 -->
               <div class="col-span-5 relative">
                 <select id="birth-year" oninput="onBirthChange()" onchange="onBirthChange()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2.5 text-sm font-bold text-white focus:outline-none focus:border-sky-500 transition appearance-none">
-                  <!-- JSで動的生成 (1920〜2026) -->
+                  <!-- JSで動的生成 (1920年〜今年) -->
                 </select>
                 <span class="absolute right-3 top-2.5 text-xs text-slate-500 pointer-events-none">年</span>
               </div>
@@ -362,7 +362,7 @@
             <div class="flex items-center justify-between">
               <label class="text-xs font-bold text-slate-400" for="ref-date">年齢の計算基準日</label>
               <button type="button" onclick="resetRefDateToday()" class="text-[11px] text-sky-400 hover:underline">
-                今日（2026/10/28）に戻す
+                今日に戻す
               </button>
             </div>
             <input type="date" id="ref-date" oninput="onBirthChange()" onchange="onBirthChange()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-white focus:outline-none focus:border-sky-500 transition" />
@@ -600,7 +600,7 @@
 
     </div>
 
-    <!-- 4. 2026年（令和8年）年齢・西暦・和暦 早見表 (全年齢一覧) -->
+    <!-- 4. 年齢・西暦・和暦 早見表 (全年齢一覧) -->
     <section class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-7 shadow-xl space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div class="flex items-center gap-2.5">
@@ -608,8 +608,8 @@
             <i class="fa-solid fa-table-list"></i>
           </div>
           <div>
-            <h2 class="text-lg sm:text-xl font-black text-white">2026年（令和8年）年齢・西暦・和暦 早見表</h2>
-            <p class="text-xs text-slate-400">今年2026年の誕生日に迎える年齢一覧（スクロールまたは検索可能）</p>
+            <h2 class="text-lg sm:text-xl font-black text-white"><span id="table-year-title">今年の</span>年齢・西暦・和暦 早見表</h2>
+            <p class="text-xs text-slate-400">今年の誕生日に迎える年齢一覧（スクロールまたは検索可能）</p>
           </div>
         </div>
 
@@ -627,13 +627,13 @@
             <tr>
               <th class="px-3.5 py-2.5 font-bold">生まれ年 (西暦)</th>
               <th class="px-3.5 py-2.5 font-bold">和暦 (元号)</th>
-              <th class="px-3 py-2.5 font-bold text-center">満年齢 (2026年)</th>
+              <th class="px-3 py-2.5 font-bold text-center">満年齢 (<span id="table-year-col">今年</span>)</th>
               <th class="px-3 py-2.5 font-bold text-center">干支</th>
               <th class="px-4 py-2.5 font-bold">節目のお祝い・出来事</th>
             </tr>
           </thead>
           <tbody id="full-age-table-body" class="divide-y divide-slate-800/60 font-mono text-slate-200">
-            <!-- JSで1925〜2026年を動的生成 -->
+            <!-- JSで1925年〜今年を動的生成 -->
           </tbody>
         </table>
       </div>
@@ -656,7 +656,7 @@
         <div class="space-y-2 text-xs font-mono">
           <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 flex items-center justify-between">
             <span class="text-sky-300 font-bold">令和（Reiwa）</span>
-            <span class="text-slate-300">西暦 − 2018 ＝ 令和（2026 − 2018 ＝ 令和8年）</span>
+            <span class="text-slate-300">西暦 − 2018 ＝ 令和（2027 − 2018 ＝ 令和9年）</span>
           </div>
           <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 flex items-center justify-between">
             <span class="text-sky-300 font-bold">平成（Heisei）</span>
@@ -724,12 +724,12 @@
         <details class="group bg-slate-950/60 border border-slate-800/80 rounded-2xl p-4 sm:p-5 transition hover:border-slate-700" open>
           <summary class="font-bold text-white cursor-pointer flex items-center justify-between gap-4 list-none text-sm sm:text-base">
             <span class="flex items-center gap-2 text-slate-100">
-              <span class="text-sky-400 font-black">Q.</span> 2026年は令和何年ですか？
+              <span class="text-sky-400 font-black">Q.</span> 2026年・2027年は令和何年ですか？
             </span>
             <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition-transform"></i>
           </summary>
           <div class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed pl-5 border-l-2 border-sky-500/30">
-            2026年は<strong>「令和8年」</strong>です。令和は2019年（平成31年）5月1日から施行されたため、西暦2026年から2018を引くことで「令和8年」と算出できます。
+            2026年は<strong>「令和8年」</strong>、2027年は<strong>「令和9年」</strong>です。令和は2019年（平成31年）5月1日から施行されたため、西暦2027年から2018を引くことで「令和9年」と算出できます。
           </div>
         </details>
 
@@ -898,9 +898,9 @@
       const monthSelect = document.getElementById('birth-month');
       const daySelect = document.getElementById('birth-day');
 
-      // 年: 2026年 〜 1920年
+      // 年: 今年 〜 1920年
       yearSelect.innerHTML = '';
-      for (let y = 2026; y >= 1920; y--) {
+      for (let y = new Date().getFullYear(); y >= 1920; y--) {
         const w = getWareki(y, 6, 1);
         const opt = document.createElement('option');
         opt.value = y;
@@ -1149,7 +1149,7 @@
         { name: '白寿', age: 99, desc: '満99歳（白）' }
       ];
 
-      const currentYear = 2026;
+      const currentYear = new Date().getFullYear();
       const grid = document.getElementById('milestones-grid');
       grid.innerHTML = '';
 
@@ -1180,11 +1180,14 @@
       });
     }
 
-    // 10. 全年齢一覧テーブル生成 (1925〜2026)
+    // 10. 全年齢一覧テーブル生成 (1925年〜今年)
     function buildFullAgeTable() {
       const tbody = document.getElementById('full-age-table-body');
       tbody.innerHTML = '';
-      const currentYear = 2026;
+      const currentYear = new Date().getFullYear();
+
+      document.getElementById('table-year-title').textContent = `${currentYear}年（${getWareki(currentYear, 6, 1).text}）`;
+      document.getElementById('table-year-col').textContent = `${currentYear}年`;
 
       for (let y = currentYear; y >= 1925; y--) {
         const w = getWareki(y, 6, 1);
@@ -1290,7 +1293,7 @@
 
     // 12. 西暦 ↔ 和暦 クイック変換
     function convertFromSeireki() {
-      const y = parseInt(document.getElementById('conv-seireki').value) || 2026;
+      const y = parseInt(document.getElementById('conv-seireki').value) || new Date().getFullYear();
       const w = getWareki(y, 6, 1);
       document.getElementById('conv-wareki-result').textContent = w.text;
     }
@@ -1298,7 +1301,7 @@
     function convertFromWareki() {
       const era = document.getElementById('conv-era').value;
       const year = parseInt(document.getElementById('conv-era-year').value) || 1;
-      let seireki = 2026;
+      let seireki;
 
       if (era === 'reiwa') seireki = 2018 + year;
       else if (era === 'heisei') seireki = 1988 + year;
@@ -1321,7 +1324,7 @@
     function shareXDirect() {
       const age = document.getElementById('res-age-man').textContent;
       const birth = document.getElementById('res-birth-full').textContent;
-      const text = `2026年（令和8年）西暦・和暦・年齢早見表！${birth}生まれは満${age}歳。\n履歴書用学歴早見表も自動計算。`;
+      const text = `西暦・和暦・年齢早見表！${birth}生まれは満${age}歳。\n履歴書用学歴早見表も自動計算。`;
       const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(window.location.href)}`;
       window.open(url, '_blank', 'width=550,height=420');
     }
@@ -1338,6 +1341,7 @@
 
     // DOMロード時
     window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('conv-seireki').value = new Date().getFullYear();
       initSelectors();
       buildFullAgeTable();
       calculateAll();

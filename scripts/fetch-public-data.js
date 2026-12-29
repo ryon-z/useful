@@ -73,7 +73,7 @@ async function fetchUSLottery() {
 async function fetchJapanCalendar() {
   console.log('[2/4] 🇯🇵 Fetching Japan National Holidays & Era Data...');
   try {
-    const year = 2026;
+    const year = new Date().getFullYear();
     const res = await fetch(`https://api.national-holidays.jp/${year}`);
     if (!res.ok) {
       throw new Error(`Japan Holidays HTTP error: ${res.status}`);
@@ -83,7 +83,7 @@ async function fetchJapanCalendar() {
     const result = {
       updatedAt: new Date().toISOString(),
       year: year,
-      reiwaYear: year - 2018, // 2026년 = 令和8年
+      reiwaYear: year - 2018,
       eraMapping: {
         Reiwa: { kanji: '令和', startYear: 2019 },
         Heisei: { kanji: '平成', startYear: 1989, endYear: 2019 },

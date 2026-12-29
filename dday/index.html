@@ -567,7 +567,7 @@
           <h2 class="text-2xl sm:text-3xl font-black text-white">부모님 음력 생신 & 제사일(기일) 양력 찾기</h2>
         </div>
         <p class="text-xs sm:text-sm text-slate-300 mb-5">
-          매년 양력 날짜가 바뀌어 헷갈리는 부모님 음력 생신과 기일(제사일)의 <strong>올해(2026년)와 내년(2027년) 양력 날짜 및 요일</strong>을 즉시 산출합니다.
+          매년 양력 날짜가 바뀌어 헷갈리는 부모님 음력 생신과 기일(제사일)의 <strong>올해와 내년 양력 날짜 및 요일</strong>을 즉시 산출합니다.
         </p>
 
         <!-- 음력 월/일 입력 박스 -->
@@ -604,43 +604,43 @@
         <!-- 3개년 양력 날짜 비교 카드 그리드 (올해, 내년, 후년) -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <!-- 올해 카드 -->
-          <div id="card-year-2026" class="bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-amber-500/60 p-5 rounded-2xl shadow-lg relative">
-            <span class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs font-black">
-              2026년 (올해)
+          <div id="card-year-0" class="bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-amber-500/60 p-5 rounded-2xl shadow-lg relative">
+            <span id="parents-0-label" class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs font-black">
+              올해
             </span>
-            <div id="parents-2026-date" class="text-2xl sm:text-3xl font-black text-amber-400 my-3">
+            <div id="parents-0-date" class="text-2xl sm:text-3xl font-black text-amber-400 my-3">
               -
             </div>
-            <div id="parents-2026-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
-            <div id="parents-2026-dday" class="text-xs sm:text-sm font-black text-amber-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
+            <div id="parents-0-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
+            <div id="parents-0-dday" class="text-xs sm:text-sm font-black text-amber-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
               D-Day 계산 중
             </div>
           </div>
 
           <!-- 내년 카드 -->
-          <div id="card-year-2027" class="bg-slate-900 border border-slate-800 p-5 rounded-2xl shadow-lg">
-            <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-bold">
-              2027년 (내년)
+          <div id="card-year-1" class="bg-slate-900 border border-slate-800 p-5 rounded-2xl shadow-lg">
+            <span id="parents-1-label" class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-bold">
+              내년
             </span>
-            <div id="parents-2027-date" class="text-2xl sm:text-3xl font-black text-white my-3">
+            <div id="parents-1-date" class="text-2xl sm:text-3xl font-black text-white my-3">
               -
             </div>
-            <div id="parents-2027-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
-            <div id="parents-2027-dday" class="text-xs sm:text-sm font-bold text-slate-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
+            <div id="parents-1-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
+            <div id="parents-1-dday" class="text-xs sm:text-sm font-bold text-slate-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
               -
             </div>
           </div>
 
           <!-- 후년 카드 -->
-          <div id="card-year-2028" class="bg-slate-900 border border-slate-800 p-5 rounded-2xl shadow-lg">
-            <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-bold">
-              2028년 (후년)
+          <div id="card-year-2" class="bg-slate-900 border border-slate-800 p-5 rounded-2xl shadow-lg">
+            <span id="parents-2-label" class="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-bold">
+              후년
             </span>
-            <div id="parents-2028-date" class="text-2xl sm:text-3xl font-black text-white my-3">
+            <div id="parents-2-date" class="text-2xl sm:text-3xl font-black text-white my-3">
               -
             </div>
-            <div id="parents-2028-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
-            <div id="parents-2028-dday" class="text-xs sm:text-sm font-bold text-slate-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
+            <div id="parents-2-dow" class="text-xs sm:text-sm text-slate-300 font-bold mb-1">-</div>
+            <div id="parents-2-dday" class="text-xs sm:text-sm font-bold text-slate-300 bg-slate-950 p-2 rounded-xl border border-slate-800">
               -
             </div>
           </div>
@@ -721,7 +721,7 @@
       <div class="text-center text-slate-400">컨텐츠 사이 인피드/본문 배너 광고 코드를 삽입하세요.</div>
     </div>
 
-    <!-- 5. 2026/2027 전통 명절 및 주요 24절기 D-Day 브리핑 -->
+    <!-- 5. 전통 명절 및 주요 24절기 D-Day 브리핑 -->
     <section class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-7 shadow-xl space-y-4">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2">
@@ -1192,12 +1192,16 @@
       if (isMemorial) guide.classList.remove('hidden');
       else guide.classList.add('hidden');
 
-      const years = [2026, 2027, 2028];
-      years.forEach(yr => {
-        const ok = LunarCal.setLunarDate(yr, m, d, false);
-        const cardDate = document.getElementById(`parents-${yr}-date`);
-        const cardDow = document.getElementById(`parents-${yr}-dow`);
-        const cardDDay = document.getElementById(`parents-${yr}-dday`);
+      const curYear = new Date().getFullYear();
+      ['올해', '내년', '후년'].forEach((label, i) => {
+        const yr = curYear + i;
+        document.getElementById(`parents-${i}-label`).textContent = `${yr}년 (${label})`;
+        // 음력 섣달 등은 전년도 음력 날짜가 올해 양력에 들어오므로 먼저 확인
+        const ok = (LunarCal.setLunarDate(yr - 1, m, d, false) && LunarCal.getSolarCalendar().year === yr)
+          || LunarCal.setLunarDate(yr, m, d, false);
+        const cardDate = document.getElementById(`parents-${i}-date`);
+        const cardDow = document.getElementById(`parents-${i}-dow`);
+        const cardDDay = document.getElementById(`parents-${i}-dday`);
 
         if (ok) {
           const s = LunarCal.getSolarCalendar();
@@ -1319,16 +1323,19 @@
       const type = document.querySelector('input[name="parents-event-type"]:checked').value === 'birthday' ? '생신' : '기일(제사)';
       const m = document.getElementById('parents-lunar-month').value;
       const d = document.getElementById('parents-lunar-day').value;
-      const d2026 = document.getElementById('parents-2026-date').textContent;
-      const dow2026 = document.getElementById('parents-2026-dow').textContent;
-      const dday2026 = document.getElementById('parents-2026-dday').textContent;
-      const d2027 = document.getElementById('parents-2027-date').textContent;
-      const dow2027 = document.getElementById('parents-2027-dow').textContent;
+      const d0 = document.getElementById('parents-0-date').textContent;
+      const dow0 = document.getElementById('parents-0-dow').textContent;
+      const dday0 = document.getElementById('parents-0-dday').textContent;
+      const d1 = document.getElementById('parents-1-date').textContent;
+      const dow1 = document.getElementById('parents-1-dow').textContent;
+
+      const label0 = document.getElementById('parents-0-label').textContent;
+      const label1 = document.getElementById('parents-1-label').textContent;
 
       return `[GoModo 부모님 음력 ${type} 일정 안내]\n` +
         `• 음력 날짜: ${m}월 ${d}일\n` +
-        `• 2026년(올해): ${d2026} (${dow2026}) [${dday2026}]\n` +
-        `• 2027년(내년): ${d2027} (${dow2027})`;
+        `• ${label0}: ${d0} (${dow0}) [${dday0}]\n` +
+        `• ${label1}: ${d1} (${dow1})`;
     }
 
     function copyParentsSchedule() {
