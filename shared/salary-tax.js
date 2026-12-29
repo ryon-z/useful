@@ -1,26 +1,31 @@
-// 2026 연봉·월급 실수령액 계산 공통 로직 (salary/, salary-timer/ 공용)
-// 근거: 국민연금(보건복지부 고시 제2026-31호), 건강·장기요양 2026 요율, 소득세법 시행령 별표 2 근로소득 간이세액표
+// 2027 연봉·월급 실수령액 계산 공통 로직 (salary/, salary-timer/ 공용)
+// 근거: 국민연금(보건복지부 고시 제2026-31호), 건강·장기요양 2027 요율, 소득세법 시행령 별표 2 근로소득 간이세액표
 // 반환값 단위: 월(원). 비과세액은 월 기준.
+// 10원 미만 절사. 1e-6은 3,000,000 × 0.009 = 26999.999… 같은 부동소수점 오차 보정
+function floorTo10(amount) {
+  return Math.floor(amount / 10 + 1e-6) * 10;
+}
+
 function computeSalaryDetails(annualGross, nonTaxMonthly, familyCount, childCount) {
   const monthlyGross = Math.floor(annualGross / 12);
   const taxableMonthly = Math.max(0, monthlyGross - nonTaxMonthly);
 
-  // 1. 국민연금 (2026 근로자 4.75%, 기준소득월액 상한 6,590,000원·하한 410,000원: 2026.7~2027.6 고시)
+  // 1. 국민연금 (2027 근로자 5%, 기준소득월액 상한 6,590,000원·하한 410,000원: 2026.7~2027.6 고시)
   const pensionBase = Math.min(6590000, Math.max(410000, taxableMonthly));
-  const nationalPension = Math.floor((pensionBase * 0.0475) / 10) * 10;
+  const nationalPension = floorTo10(pensionBase * 0.05);
 
-  // 2. 건강보험 (2026 근로자 3.595%, 총 7.19%)
-  const healthInsurance = Math.floor((taxableMonthly * 0.03595) / 10) * 10;
+  // 2. 건강보험 (2027 근로자 3.595%, 총 7.19% 동결)
+  const healthInsurance = floorTo10(taxableMonthly * 0.03595);
 
-  // 3. 장기요양 (2026 소득 대비 0.9448% = 건보료의 약 13.14%)
-  const longTermCare = Math.floor((healthInsurance * 0.1314) / 10) * 10;
+  // 3. 장기요양 (2027 소득 대비 0.9994% = 건보료의 약 13.90%)
+  const longTermCare = floorTo10(healthInsurance * 0.139);
 
-  // 4. 고용보험 (0.9%)
-  const employmentInsurance = Math.floor((taxableMonthly * 0.009) / 10) * 10;
+  // 4. 고용보험 (0.9%, 1.0% 인상안은 2026-12-29 기준 미공포)
+  const employmentInsurance = floorTo10(taxableMonthly * 0.009);
 
   // 5. 근로소득세 (국세청 근로소득 간이세액표)
   const monthlyIncomeTax = computeWithholdingTax(taxableMonthly, familyCount, childCount);
-  const localIncomeTax = Math.floor((monthlyIncomeTax * 0.1) / 10) * 10;
+  const localIncomeTax = floorTo10(monthlyIncomeTax * 0.1);
 
   const totalDeductions = nationalPension + healthInsurance + longTermCare + employmentInsurance + monthlyIncomeTax + localIncomeTax;
   const netMonthly = Math.max(0, monthlyGross - totalDeductions);
