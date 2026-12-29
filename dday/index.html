@@ -159,7 +159,7 @@
   <script src="./korean-lunar-calendar.min.js"></script>
 
   <!-- 다크/라이트 테마 스타일 및 스크립트 -->
-  <link rel="stylesheet" href="../theme.css?v=2">
+  <link rel="stylesheet" href="../theme.css?v=3">
   <script src="../theme.js"></script>
   <!-- SHARED:ADSENSE -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4528673716962845" crossorigin="anonymous"></script>
@@ -992,6 +992,8 @@
         resBadge.textContent = '양력 변환 결과';
       }
 
+      updateDayOptions('conv-year', 'conv-month', 'conv-day');
+
       convertDate();
     }
 
@@ -1014,8 +1016,9 @@
       mSel.innerHTML = mHtml;
 
       updateDayOptions(yId, mId, dId, defD);
-      ySel.addEventListener('change', () => updateDayOptions(yId, mId, dId));
-      mSel.addEventListener('change', () => updateDayOptions(yId, mId, dId));
+      const refreshDays = () => { updateDayOptions(yId, mId, dId); convertDate(); };
+      ySel.addEventListener('change', refreshDays);
+      mSel.addEventListener('change', refreshDays);
     }
 
     function updateDayOptions(yId, mId, dId, forceDay = null) {
@@ -1025,7 +1028,8 @@
 
       const y = parseInt(ySel.value, 10);
       const m = parseInt(mSel.value, 10);
-      const lastDay = new Date(y, m, 0).getDate();
+      // 음력은 최대 30일까지 (없는 날짜는 변환 시 안내)
+      const lastDay = DDayState.convDirection === 'lunar2solar' ? 30 : new Date(y, m, 0).getDate();
 
       const curDay = forceDay || parseInt(dSel.value, 10) || 1;
       let dHtml = '';
@@ -1088,6 +1092,7 @@
         const ok = LunarCal.setLunarDate(y, m, d, isLeap);
         if (!ok) {
           resMain.textContent = '해당 음력 날짜가 존재하지 않거나 지원 범위를 벗어났습니다.';
+          resDow.textContent = resGapja.textContent = resZodiac.textContent = resDDay.textContent = '-';
           return;
         }
 
@@ -1271,13 +1276,14 @@
       ];
 
       const curYear = new Date().getFullYear();
+      const todayStart = new Date().setHours(0, 0, 0, 0); // 명절 당일은 D-Day로 표시
       const container = document.getElementById('holidays-grid');
 
       container.innerHTML = holidays.map(h => {
         let targetDate = null;
         if (h.isSolar) {
           targetDate = new Date(curYear, h.solarM - 1, h.solarD);
-          if (new Date() > targetDate) {
+          if (todayStart > targetDate) {
             targetDate = new Date(curYear + 1, h.solarM - 1, h.solarD);
           }
         } else {
@@ -1285,7 +1291,7 @@
           LunarCal.setLunarDate(curYear, h.lunarM, h.lunarD, false);
           let s = LunarCal.getSolarCalendar();
           targetDate = new Date(s.year, s.month - 1, s.day);
-          if (new Date() > targetDate) {
+          if (todayStart > targetDate) {
             LunarCal.setLunarDate(curYear + 1, h.lunarM, h.lunarD, false);
             s = LunarCal.getSolarCalendar();
             targetDate = new Date(s.year, s.month - 1, s.day);

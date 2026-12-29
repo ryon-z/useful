@@ -309,7 +309,7 @@
               <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 font-black text-xl">
                 $
               </div>
-              <input type="number" id="bill-input" value="120.00" min="0" step="0.01" oninput="calculateTip()" class="w-full pl-9 pr-4 py-3.5 bg-slate-950 border border-slate-700 rounded-2xl text-white font-black text-2xl sm:text-3xl focus:outline-none focus:border-sky-500 transition shadow-inner">
+              <input type="number" id="bill-input" value="120.00" min="0" step="0.01" oninput="updateTaxFromRate(); calculateTip()" class="w-full pl-9 pr-4 py-3.5 bg-slate-950 border border-slate-700 rounded-2xl text-white font-black text-2xl sm:text-3xl focus:outline-none focus:border-sky-500 transition shadow-inner">
             </div>
 
             <!-- Quick Bill Presets -->
@@ -947,7 +947,7 @@
     }
 
     function updateTaxFromRate() {
-      const rate = parseFloat(document.getElementById('tax-rate-input').value) || 8.875;
+      const rate = parseFloat(document.getElementById('tax-rate-input').value) || 0;
       const bill = parseFloat(document.getElementById('bill-input').value) || 0;
       document.getElementById('tax-amount-input').value = (bill * (rate / 100)).toFixed(2);
     }

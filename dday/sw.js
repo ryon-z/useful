@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gomodo-dday-v1';
+const CACHE_NAME = 'gomodo-dday-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -28,8 +28,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   e.respondWith(
-    caches.match(e.request).then((res) => {
-      return res || fetch(e.request).catch(() => caches.match('./index.html'));
-    })
+    // 네트워크 우선, 오프라인일 때만 캐시
+    fetch(e.request).catch(() => caches.match(e.request))
   );
 });
