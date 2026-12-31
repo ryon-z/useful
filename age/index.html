@@ -162,7 +162,7 @@
   </style>
 
   <!-- 테마 시스템 (다크/라이트) -->
-  <link rel="stylesheet" href="../theme.css?v=2">
+  <link rel="stylesheet" href="../theme.css?v=3">
   <script src="../theme.js"></script>
   <!-- SHARED:ADSENSE -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4528673716962845" crossorigin="anonymous"></script>
@@ -1394,7 +1394,10 @@
 
       // URL 파라미터 동기화 (Omni 바이럴 상태 보존)
       if (window.updateUrlParams) {
-        window.updateUrlParams({ birth: birthStr, target: targetStr });
+        window.updateUrlParams({
+          birth: document.getElementById('birth-input').value,
+          target: document.getElementById('target-date-input').value
+        });
       }
     }
 
@@ -1448,7 +1451,10 @@
       if (window.getUrlParams) {
         const params = window.getUrlParams();
         if (params.birth && /^\d{4}-\d{2}-\d{2}$/.test(params.birth)) {
-          document.getElementById('birth-input').value = params.birth;
+          const [by, bm, bd] = params.birth.split('-').map(Number);
+          if (by >= 1930 && new Date(by, bm - 1, bd) <= today && new Date(by, bm - 1, bd).getMonth() === bm - 1) {
+            Object.assign(BirthCal, { selectedYear: by, selectedMonth: bm, selectedDay: bd, viewYear: by, viewMonth: bm });
+          }
         }
         if (params.target && /^\d{4}-\d{2}-\d{2}$/.test(params.target)) {
           document.getElementById('target-date-input').value = params.target;

@@ -487,3 +487,22 @@ html.light footer {
   cursor: pointer;
   user-select: none;
 }
+
+/* 모바일 헤더: 제목이 길어도 가로로 넘치지 않도록 축소·말줄임 */
+@media (max-width: 639px) {
+  header > div > div:first-child,
+  header > div > div:first-child > div:last-child {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+  /* 제목 글자 자리를 확보하기 위해 장식 아이콘은 숨김 */
+  header > div > div:first-child > div:last-child > div:first-child {
+    display: none;
+  }
+  header > div > div:first-child span.font-black {
+    font-size: 0.875rem;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

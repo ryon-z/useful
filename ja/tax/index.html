@@ -13,9 +13,9 @@
     // 기록 후 주소창에서 utm_* 제거: 공유 링크에 유입 출처가 섞이지 않도록 하고, 도구 URL 상태 동기화와의 충돌 방지
     try { if (/[?&]utm_/.test(location.search)) { var u = new URL(location.href); Array.from(u.searchParams.keys()).filter(function (k) { return k.indexOf('utm_') === 0; }).forEach(function (k) { u.searchParams.delete(k); }); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } } catch (e) {}
   </script>
-  <title>消費税・軽減税率（8%・10%）＆インボイス計算機 - 経過措置50%控除・端数処理 | GoModo</title>
-  <meta name="description" content="2026年最新インボイス制度対応！税込・税抜の相互変換、標準税率10% vs 軽減税率8%の差額、免税事業者からの仕入税額控除（50%・80%経過措置）、端数処理（切り捨て等）を瞬時に計算。">
-  <meta name="keywords" content="消費税計算機, 軽減税率計算, 税込税抜変換, インボイス経過措置計算, 免税事業者仕入控除50%, 消費税端数処理切り捨て, 8パーセント10パーセント計算, GoModo">
+  <title>消費税・軽減税率（8%・10%）＆インボイス計算機 - 経過措置70%控除・端数処理 | GoModo</title>
+  <meta name="description" content="2026年最新インボイス制度対応！税込・税抜の相互変換、標準税率10% vs 軽減税率8%の差額、免税事業者からの仕入税額控除（70%・50%経過措置）、端数処理（切り捨て等）を瞬時に計算。">
+  <meta name="keywords" content="消費税計算機, 軽減税率計算, 税込税抜変換, インボイス経過措置計算, 免税事業者仕入控除70%, 消費税端数処理切り捨て, 8パーセント10パーセント計算, GoModo">
   <meta name="author" content="GoModo">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://www.gomodo.cloud/ja/tax/">
@@ -28,7 +28,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GoModo 日本版">
   <meta property="og:title" content="消費税・軽減税率（8%・10%）＆インボイス計算機 | GoModo">
-  <meta property="og:description" content="税込・税抜変換、10%標準 vs 8%軽減税率比較、インボイス経過措置50%控除を瞬時計算">
+  <meta property="og:description" content="税込・税抜変換、10%標準 vs 8%軽減税率比較、インボイス経過措置70%控除を瞬時計算">
   <meta property="og:url" content="https://www.gomodo.cloud/ja/tax/">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:image" content="https://www.gomodo.cloud/og-image.png">
@@ -36,7 +36,7 @@
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="消費税・軽減税率（8%・10%）＆インボイス計算機 | GoModo">
-  <meta name="twitter:description" content="税込・税抜変換、10%標準 vs 8%軽減税率比較、インボイス経過措置50%控除を瞬時計算">
+  <meta name="twitter:description" content="税込・税抜変換、10%標準 vs 8%軽減税率比較、インボイス経過措置70%控除を瞬時計算">
   <meta name="twitter:image" content="https://www.gomodo.cloud/og-image.png">
 
   <!-- Favicon -->
@@ -64,7 +64,7 @@
   </script>
 
   <!-- テーマシステム (ダーク/ライト) -->
-  <link rel="stylesheet" href="../../theme.css?v=2">
+  <link rel="stylesheet" href="../../theme.css?v=3">
   <script src="../../theme.js"></script>
 
   <!-- Google AdSense -->
@@ -82,7 +82,7 @@
     "url": "https://www.gomodo.cloud/ja/tax/",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "All",
-    "description": "消費税10%（標準税率）および8%（軽減税率）の税込・税抜金額、端数処理（切り捨て/四捨五入/切り上げ）、インボイス制度の経過措置（80%/50%仕入税額控除）を瞬時に算出する計算ツール。",
+    "description": "消費税10%（標準税率）および8%（軽減税率）の税込・税抜金額、端数処理（切り捨て/四捨五入/切り上げ）、インボイス制度の経過措置（70%/50%仕入税額控除）を瞬時に算出する計算ツール。",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -92,7 +92,7 @@
       "税込・税抜双方向の瞬時相互変換",
       "10%（標準税率）と8%（軽減税率）の同時税額比較",
       "端数処理方式（切り捨て・四捨五入・切り上げ）選択",
-      "インボイス制度対応 免税事業者からの仕入税額控除（80%・50%経過措置）計算",
+      "インボイス制度対応 免税事業者からの仕入税額控除（70%・50%経過措置）計算",
       "標準税率10%＋軽減税率8%の複数品目同時合算",
       "請求書・領収書用テキストの1クリックコピー＆LINE共有"
     ]
@@ -148,7 +148,7 @@
         "name": "インボイス制度における免税事業者の経過措置とは何ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "インボイス発行事業者以外の免税事業者等からの課税仕入れであっても、一定期間は仕入税額相当額の一定割合を仕入税額控除できる特例です。2023年10月1日〜2026年9月30日までは80%控除、2026年10月1日〜2029年9月30日までは50%控除が適用されます。"
+          "text": "インボイス発行事業者以外の免税事業者等からの課税仕入れであっても、一定期間は仕入税額相当額の一定割合を仕入税額控除できる特例です。令和8年度税制改正により、2026年9月30日までは80%、2026年10月1日〜2028年9月30日は70%、2028年10月1日〜2030年9月30日は50%、2030年10月1日〜2031年9月30日は30%の控除となります。"
         }
       }
     ]
@@ -268,7 +268,7 @@
         消費税・軽減税率（10%・8%）計算機
       </h1>
       <p class="text-xs sm:text-sm text-slate-400">
-        税込・税抜の双方向スピード換算、1円未満の端数処理（切り捨て・四捨五入・切り上げ）、インボイス免税事業者経過措置（80%・50%控除）に対応した日本国税庁基準の計算ツールです。
+        税込・税抜の双方向スピード換算、1円未満の端数処理（切り捨て・四捨五入・切り上げ）、インボイス免税事業者経過措置（70%・50%控除）に対応した日本国税庁基準の計算ツールです。
       </p>
     </div>
 
@@ -348,7 +348,7 @@
             <button type="button" onclick="toggleInvoicePanel()" class="w-full flex items-center justify-between py-2 text-xs font-bold text-emerald-400 hover:text-emerald-300 transition">
               <span class="flex items-center gap-1.5">
                 <i class="fa-solid fa-file-invoice-dollar"></i>
-                <span>インボイス制度 経過措置（仕入税額控除 <span id="inv-pct-label">50</span>%）</span>
+                <span>インボイス制度 経過措置（仕入税額控除 <span id="inv-pct-label">70</span>%）</span>
               </span>
               <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200" id="invoice-arrow"></i>
             </button>
@@ -357,10 +357,14 @@
               <p class="text-[11px] text-slate-400 leading-relaxed">
                 適格請求書発行事業者以外の免税事業者等からの仕入れであっても、一定期間は仕入税額相当額の一定割合を控除可能です。
               </p>
-              <div class="grid grid-cols-2 gap-2">
-                <button type="button" onclick="setInvoiceDeduction(50)" id="inv-deduct-50" class="p-2.5 rounded-xl border font-bold text-left transition bg-emerald-500/20 text-emerald-300 border-emerald-500/40">
-                  <div class="text-xs">50%控除（現行）</div>
-                  <div class="text-[10px] text-slate-400">2026年10月1日〜2029年9月</div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <button type="button" onclick="setInvoiceDeduction(70)" id="inv-deduct-70" class="p-2.5 rounded-xl border font-bold text-left transition bg-emerald-500/20 text-emerald-300 border-emerald-500/40">
+                  <div class="text-xs">70%控除（現行）</div>
+                  <div class="text-[10px] text-slate-400">2026年10月〜2028年9月</div>
+                </button>
+                <button type="button" onclick="setInvoiceDeduction(50)" id="inv-deduct-50" class="p-2.5 rounded-xl border font-bold text-left transition bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700">
+                  <div class="text-xs">50%控除（次期）</div>
+                  <div class="text-[10px] text-slate-400">2028年10月〜2030年9月</div>
                 </button>
                 <button type="button" onclick="setInvoiceDeduction(80)" id="inv-deduct-80" class="p-2.5 rounded-xl border font-bold text-left transition bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700">
                   <div class="text-xs">80%控除（前期）</div>
@@ -575,12 +579,12 @@
           <details class="group bg-slate-950/60 border border-slate-800/80 rounded-2xl p-4 sm:p-5 transition hover:border-slate-700">
             <summary class="font-bold text-white cursor-pointer flex items-center justify-between gap-4 list-none text-sm sm:text-base">
               <span class="flex items-center gap-2 text-slate-100">
-                <span class="text-emerald-400 font-black">Q.</span> インボイス制度の経過措置（80%・50%控除）とは何ですか？
+                <span class="text-emerald-400 font-black">Q.</span> インボイス制度の経過措置（70%・50%控除）とは何ですか？
               </span>
               <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition-transform"></i>
             </summary>
             <p class="mt-3 text-slate-300 leading-relaxed text-xs sm:text-sm pl-5 border-l-2 border-emerald-500/30">
-              適格請求書発行事業者ではない免税事業者からの仕入れでも、制度導入後の激変緩和措置として一定割合の仕入税額控除が認められます。2023年10月〜2026年9月までは80%控除、2026年10月〜2029年9月までは50%控除が可能です。
+              適格請求書発行事業者ではない免税事業者からの仕入れでも、制度導入後の激変緩和措置として一定割合の仕入税額控除が認められます。令和8年度税制改正で見直され、2026年9月までは80%、2026年10月〜2028年9月は70%、2028年10月〜2030年9月は50%、2030年10月〜2031年9月は30%の控除となります。
             </p>
           </details>
 
@@ -646,7 +650,7 @@
     let currentMode = 'ex'; // 'ex': 税抜➔税込, 'in': 税込➔税抜
     let currentRate = 10;   // 10 or 8
     let currentRounding = 'floor'; // 'floor', 'round', 'ceil'
-    let currentInvoiceDeduct = 50; // 50 or 80
+    let currentInvoiceDeduct = 70; // 70, 50 or 80
 
     function setMode(mode) {
       currentMode = mode;
@@ -723,17 +727,13 @@
 
     function setInvoiceDeduction(pct) {
       currentInvoiceDeduct = pct;
-      const btn50 = document.getElementById('inv-deduct-50');
-      const btn80 = document.getElementById('inv-deduct-80');
       const pctLabel = document.getElementById('inv-pct-label');
 
-      if (pct === 50) {
-        btn50.className = 'p-2.5 rounded-xl border font-bold text-left transition bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
-        btn80.className = 'p-2.5 rounded-xl border font-bold text-left transition bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700';
-      } else {
-        btn80.className = 'p-2.5 rounded-xl border font-bold text-left transition bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
-        btn50.className = 'p-2.5 rounded-xl border font-bold text-left transition bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700';
-      }
+      [70, 50, 80].forEach(p => {
+        document.getElementById('inv-deduct-' + p).className = 'p-2.5 rounded-xl border font-bold text-left transition ' + (p === pct
+          ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+          : 'bg-slate-800 text-slate-300 border-slate-700 hover:bg-slate-700');
+      });
       if (pctLabel) pctLabel.textContent = pct;
       calculateTax();
     }
@@ -755,7 +755,7 @@
       setMode('ex');
       setTaxRate(10);
       setRounding('floor');
-      setInvoiceDeduction(50);
+      setInvoiceDeduction(70);
       calculateTax();
     }
 

@@ -106,7 +106,7 @@
             "name": "미국 주식 연말 절세를 위해 언제까지 매도해야 하나요? (T+1 결제일)",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2024년 5월부터 미국 증시 결제 주기가 T+2에서 T+1로 단축되었습니다. 해외주식 양도세는 '체결일'이 아닌 '결제일' 기준이므로, 연말 마지막 거래일(12월 31일)에 결제가 완료되려면 통상 12월 30일(수) 미국 정규장 종료 전까지 매도 주문이 체결되어야 해당 연도 세금에 반영됩니다."
+              "text": "2024년 5월부터 미국 증시 결제 주기가 T+2에서 T+1로 단축되었습니다. 해외주식 양도세는 '체결일'이 아닌 '결제일' 기준이며, 시차와 국내 증권사 결제 절차 때문에 하루가 더 필요합니다. 2026년 귀속은 미국 현지 12월 29일(화) 체결분까지이고, 한국시간으로는 12월 30일(수) 오전 6시에 정규장이 끝납니다. 현지 12월 30일(한국시간 30일 밤)부터 매도하면 2027년 귀속입니다. 애프터마켓 인정 시각은 증권사마다 다르므로 이용 중인 증권사 공지를 확인하세요."
             }
           },
           {
@@ -114,7 +114,7 @@
             "name": "미국 배당주(SCHD 등) 배당금이 1,000만 원을 넘으면 건강보험 피부양자가 박탈되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "네, 국민건강보험법 시행규칙에 따라 연간 금융소득(배당금+이자)이 1,000만 원을 초과할 경우 건강보험 피부양자 자격 심사 대상이 되어 지역가입자로 전환될 수 있습니다. 또한 2,000만 원 초과 시에는 타 소득과 합산되어 종합소득세(6%~45%) 과세 대상이 됩니다."
+              "text": "1,000만 원을 넘었다고 바로 박탈되지는 않습니다. 피부양자는 연간 합산소득이 2,000만 원 이하여야 하는데, 금융소득(배당+이자)은 1,000만 원 이하이면 합산하지 않고 1,000만 원을 넘으면 전액 합산합니다. 그래서 연금 등 다른 소득과 합쳐 2,000만 원을 넘거나, 재산세 과세표준이 5억 4천만 원을 넘고 합산소득이 1,000만 원을 넘으면 자격을 잃습니다. 금융소득이 2,000만 원을 넘으면 금융소득종합과세 대상도 됩니다."
             }
           },
           {
@@ -152,7 +152,7 @@
   </style>
 
   <!-- 테마 시스템 -->
-  <link rel="stylesheet" href="../theme.css?v=2">
+  <link rel="stylesheet" href="../theme.css?v=3">
   <script src="../theme.js"></script>
   <!-- SHARED:ADSENSE -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4528673716962845" crossorigin="anonymous"></script>
@@ -553,10 +553,10 @@
               </span>
             </div>
             <h3 class="text-base sm:text-lg font-black text-white">
-              2026년 절세 마감: <span class="text-sky-400">12월 30일(수) 밤 23:30</span> 체결분까지!
+              2026년 절세 마감: <span class="text-sky-400">한국시간 12월 30일(수) 오전 6시</span> 정규장 체결분까지!
             </h3>
             <p class="text-xs text-slate-300 leading-relaxed">
-              미국 증시 결제 주기는 T+1일이므로, <strong class="text-amber-300">12월 31일 폐장일에 매도하면 2027년 세금으로 이월</strong>되어 올해 250만 원 공제를 받을 수 없습니다.
+              미국 현지 12월 29일(화) 체결분까지 올해 세금에 반영됩니다. <strong class="text-amber-300">한국시간 30일 밤에 열리는 장부터 매도하면 2027년 귀속</strong>이 되어 올해 손익과 합산되지 않습니다. 애프터마켓 인정 시각은 증권사마다 다르니 공지를 확인하세요.
             </p>
           </div>
 
@@ -609,7 +609,7 @@
               <i class="fa-solid fa-lightbulb text-amber-400"></i> 손익통산(손절) 절세 원리
             </div>
             <p class="text-[11px] text-slate-400 leading-relaxed">
-              수익이 250만 원을 초과할 경우, 현재 물려있는 마이너스 계좌/종목을 연말 폐장일 전 손절 매도하여 <strong>순수익을 250만 원에 맞추면 양도세(22%)를 합법적으로 0원</strong>으로 만들 수 있습니다.
+              수익이 250만 원을 초과할 경우, 현재 물려있는 마이너스 계좌/종목을 연말 매도 마감 전 손절 매도하여 <strong>순수익을 250만 원에 맞추면 양도세(22%)를 합법적으로 0원</strong>으로 만들 수 있습니다.
             </p>
           </div>
         </div>
@@ -735,12 +735,12 @@
                   <i class="fa-solid fa-shield-heart"></i>
                 </div>
                 <div>
-                  <h3 class="text-base sm:text-lg font-black text-white" id="div-safety-title">피부양자 자격 안전 유지</h3>
-                  <div class="text-xs text-slate-400" id="div-safety-subtitle">연간 금융소득 1,000만 원 이하 기준 충족</div>
+                  <h3 class="text-base sm:text-lg font-black text-white" id="div-safety-title">배당 때문에 탈락할 위험 낮음</h3>
+                  <div class="text-xs text-slate-400" id="div-safety-subtitle">연간 금융소득 1,000만 원 이하 (합산 제외)</div>
                 </div>
               </div>
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2" id="div-safety-desc">
-                연간 배당소득이 1,000만 원 이하이므로 건강보험 피부양자 자격이 안전하게 유지되며, 미국 15% 원천징수로 세무 과세가 종결됩니다.
+                다른 이자·배당을 더해도 1,000만 원 이하라면 건강보험 합산소득에 포함되지 않습니다. 국내 증권사를 통해 받은 배당은 미국 15% 원천징수로 과세가 끝납니다.
               </p>
             </div>
 
@@ -755,7 +755,7 @@
               </div>
               <div class="flex justify-between text-[10px] text-slate-500 font-bold">
                 <span>0원 (안전)</span>
-                <span class="text-amber-400">1,000만 (피부양자 위험)</span>
+                <span class="text-amber-400">1,000만 (전액 합산 시작)</span>
                 <span class="text-rose-400">2,000만 (종합과세 폭탄)</span>
               </div>
             </div>
@@ -876,7 +876,7 @@
             <span>손실확정(Tax-Loss Harvesting) 기법</span>
           </h3>
           <p>
-            한국 세법에는 미국 IRS와 같은 30일 이내 재매수 금지 규정인 <strong>워시세일 룰(Wash Sale Rule)이 존재하지 않습니다.</strong> 따라서 올해 테슬라나 엔비디아로 큰 이익을 실현했다면, 계좌에서 마이너스 상태인 종목을 12월 30일(결제일 기준 폐장일) 전 매도하여 순이익을 250만 원 이하로 맞춘 후 다음 날 재매수해도 완벽하게 합법적인 절세로 인정받습니다.
+            한국 세법에는 미국 IRS와 같은 30일 이내 재매수 금지 규정인 <strong>워시세일 룰(Wash Sale Rule)이 존재하지 않습니다.</strong> 따라서 올해 테슬라나 엔비디아로 큰 이익을 실현했다면, 계좌에서 마이너스 상태인 종목을 연말 매도 마감(2026년은 미국 현지 12월 29일 체결분) 전에 매도하여 순이익을 250만 원 이하로 맞춘 후 다음 날 재매수해도 완벽하게 합법적인 절세로 인정받습니다.
           </p>
         </div>
 
@@ -886,7 +886,7 @@
             <span>배우자 6억 증여 취득가액 리셋 기법</span>
           </h3>
           <p>
-            상속세 및 증여세법 제53조에 따라 배우자 간 증여는 <strong>10년간 6억 원까지 증여세가 전액 면제</strong>됩니다. 양도차익이 수억 원에 달하는 미국 주식을 매도하기 전 배우자에게 증여하면, 수증자(배우자)의 주식 취득가액이 '증여일 전후 2개월(총 4개월) 종가 평균'으로 새롭게 리셋됩니다. 이후 배우자가 매도하면 양도차익이 거의 발생하지 않아 수천만 원의 세금을 아낄 수 있습니다.
+            상속세 및 증여세법 제53조에 따라 배우자 간 증여는 <strong>10년간 6억 원까지 증여세가 전액 면제</strong>됩니다. 양도차익이 수억 원에 달하는 미국 주식을 매도하기 전 배우자에게 증여하면, 수증자(배우자)의 주식 취득가액이 '증여일 전후 2개월(총 4개월) 종가 평균'으로 새롭게 리셋됩니다. <strong class="text-amber-300">단, 2025년 1월 1일 이후 증여분은 증여받고 1년 안에 팔면 이월과세(소득세법 제97조의2)로 증여자의 원래 취득가액이 적용되어 절세 효과가 사라집니다.</strong> 증여 후 1년이 지나 매도해야 하며, 해외주식 평가 방법과 증여세 신고는 세무서나 세무사에게 확인하세요.
           </p>
         </div>
 
@@ -896,7 +896,7 @@
             <span>배당소득 1,000만 건보료 &amp; ISA 활용법</span>
           </h3>
           <p>
-            SCHD, JEPI 등 미국 고배당주에 직접 투자할 때 배당소득(금융소득)이 <strong>연 1,000만 원을 초과하면 건강보험 피부양자 자격이 박탈</strong>되어 매월 수십만 원의 지역건보료 고지서가 날아올 수 있습니다. 이를 방지하려면 국내 상장 미국 ETF(TIGER 미국배당다우존스 등)를 <strong>중개형 ISA 계좌 또는 연금저축계좌</strong>에 담아 비과세 및 9.9% 분리과세 혜택을 챙겨야 합니다.
+            SCHD, JEPI 등 미국 고배당주에 직접 투자할 때 이자·배당이 <strong>연 1,000만 원을 넘으면 전액이 건강보험 합산소득에 포함</strong>됩니다. 다른 소득과 합쳐 <strong>2,000만 원을 넘으면(재산세 과세표준 5억 4천만 원 초과 시 1,000만 원) 피부양자 자격을 잃고</strong> 지역건보료를 내게 됩니다. 이를 줄이려면 국내 상장 미국 ETF(TIGER 미국배당다우존스 등)를 <strong>중개형 ISA 계좌 또는 연금저축계좌</strong>에 담아 비과세 및 9.9% 분리과세 혜택을 챙겨야 합니다.
           </p>
         </div>
       </div>
@@ -945,7 +945,7 @@
               <i class="fa-solid fa-chevron-down text-xs text-slate-500 group-open:rotate-180 transition-transform"></i>
             </summary>
             <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed border-t border-slate-800/60 pt-3">
-              불가능합니다. 현행 한국 세법상 해외주식 양도차손은 다음 해로 이월되지 않고 당해 연도 12월 31일에 전액 소멸합니다. 따라서 손실 중인 종목이 있다면 반드시 당해 연도 폐장일 전에 매도하여 올해 발생한 이익과 상계 처리해야만 절세 혜택을 누릴 수 있습니다.
+              불가능합니다. 현행 한국 세법상 해외주식 양도차손은 다음 해로 이월되지 않고 당해 연도 12월 31일에 전액 소멸합니다. 따라서 손실 중인 종목이 있다면 반드시 당해 연도 매도 마감(결제일 기준) 전에 매도하여 올해 발생한 이익과 상계 처리해야만 절세 혜택을 누릴 수 있습니다.
             </p>
           </details>
 
@@ -1374,9 +1374,9 @@
         divSafetyCardEl.className = 'p-5 rounded-2xl border transition-all mb-4 bg-emerald-950/20 border-emerald-500/30';
         divSafetyIconEl.className = 'w-10 h-10 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg font-black';
         divSafetyIconEl.innerHTML = '<i class="fa-solid fa-shield-heart"></i>';
-        divSafetyTitleEl.textContent = '피부양자 자격 안전 유지';
-        divSafetySubtitleEl.textContent = '연간 금융소득 1,000만 원 이하 기준 충족';
-        divSafetyDescEl.textContent = '연간 배당소득이 1,000만 원 이하이므로 건강보험 피부양자 자격이 안전하게 유지되며, 미국 15% 원천징수로 과세가 종결됩니다.';
+        divSafetyTitleEl.textContent = '배당 때문에 탈락할 위험 낮음';
+        divSafetySubtitleEl.textContent = '연간 금융소득 1,000만 원 이하 (합산 제외)';
+        divSafetyDescEl.textContent = '다른 이자·배당을 더해도 1,000만 원 이하라면 건강보험 합산소득에 포함되지 않습니다. 국내 증권사를 통해 받은 배당은 미국 15% 원천징수로 과세가 끝납니다.';
       } else if (annualTotal <= 20000000) {
         // 🟡 주의
         divProgressBarEl.className = 'h-full bg-amber-500 transition-all duration-500';
@@ -1386,9 +1386,9 @@
         divSafetyCardEl.className = 'p-5 rounded-2xl border transition-all mb-4 bg-amber-950/20 border-amber-500/30';
         divSafetyIconEl.className = 'w-10 h-10 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg font-black';
         divSafetyIconEl.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i>';
-        divSafetyTitleEl.textContent = '건보료 피부양자 탈락 위험';
-        divSafetySubtitleEl.textContent = '연간 금융소득 1,000만 원 초과 (국민건강보험법 기준)';
-        divSafetyDescEl.textContent = '종합소득세 과세 대상은 아니나(2,000만 원 이하), 건보공단 피부양자 인정기준(소득 1,000만 원 초과)에 해당하여 지역가입자로 전환되어 매월 건강보험료가 부과될 수 있습니다.';
+        divSafetyTitleEl.textContent = '다른 소득·재산에 따라 피부양자 탈락 가능';
+        divSafetySubtitleEl.textContent = '연간 금융소득 1,000만 원 초과 (전액 합산)';
+        divSafetyDescEl.textContent = '금융소득 전액이 건강보험 합산소득에 들어갑니다. 연금 등 다른 소득과 합쳐 2,000만 원을 넘거나, 재산세 과세표준이 5억 4천만 원을 넘으면 피부양자 자격을 잃고 지역가입자로 전환됩니다. 둘 다 아니면 자격은 유지됩니다.';
       } else {
         // 🔴 경고
         divProgressBarEl.className = 'h-full bg-rose-500 transition-all duration-500';
@@ -1400,15 +1400,15 @@
         divSafetyIconEl.innerHTML = '<i class="fa-solid fa-radiation"></i>';
         divSafetyTitleEl.textContent = '금융소득종합과세 & 건보료 직격탄';
         divSafetySubtitleEl.textContent = '연간 금융소득 2,000만 원 초과 (소득세법 제14조)';
-        divSafetyDescEl.textContent = '2,000만 원 초과분은 근로/사업소득과 합산되어 6%~45% 누진세율이 적용되며, 건보료 피부양자 자격이 즉시 박탈되고 소득월액 보험료가 추가 부과됩니다.';
+        divSafetyDescEl.textContent = '2,000만 원 초과분은 근로/사업소득과 합산되어 6%~45% 누진세율이 적용되며, 합산소득 2,000만 원 초과로 건강보험 피부양자 요건을 벗어납니다. 직장가입자는 보수 외 소득 2,000만 원 초과분에 보험료가 추가됩니다.';
       }
       syncToUrl();
     }
 
     // T+1 결제일 카운트다운 타이머
     function updateCountdownTimer() {
-      // 2026년 12월 30일 23:30:00 (KST)
-      const targetDate = new Date('2026-12-30T23:30:00+09:00');
+      // 미국 현지 12월 29일 정규장 종료 = 한국시간 12월 30일 06:00 (이후 체결분은 결제일 기준 2027년 귀속)
+      const targetDate = new Date('2026-12-30T06:00:00+09:00');
       const now = new Date();
       const diff = targetDate - now;
 
