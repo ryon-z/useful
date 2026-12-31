@@ -161,7 +161,7 @@ htmlFiles.forEach(file => {
     pageErrors.push('Missing JSON-LD structured data');
   }
 
-  if (!content.includes('© 2026 GoModo')) {
+  if (!content.includes('© 2027 GoModo')) {
     pageErrors.push('Missing unified footer copyright');
   }
 

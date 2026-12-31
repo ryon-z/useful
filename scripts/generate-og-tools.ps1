@@ -4,16 +4,16 @@
 Add-Type -AssemblyName System.Drawing
 
 $tools = @(
-    @{ path = 'stock-tax'; font = 'Noto Sans KR'; badge = '2026 연말 절세 시즌'
+    @{ path = 'stock-tax'; font = 'Noto Sans KR'; badge = '2027년 귀속'
        title = '해외주식 양도소득세 계산기'; sub = '250만 원 기본공제 · 손익통산 절세 시뮬레이터'
        chips = @('양도세 22% 자동 계산', '필요 손절액 역산', '연말 매도 마감 카운트다운') },
-    @{ path = 'salary'; font = 'Noto Sans KR'; badge = '2026 최신 요율'
+    @{ path = 'salary'; font = 'Noto Sans KR'; badge = '2027 최신 요율'
        title = '연봉 실수령액 계산기'; sub = '4대보험 · 소득세 공제 후 월 실수령액 즉시 계산'
        chips = @('연봉별 조견표', '부양가족 · 비과세 반영', '공제 항목 상세 내역') },
     @{ path = 'ja/warikan'; font = 'Yu Gothic'; badge = '忘年会・新年会シーズン'
        title = '飲み会 割り勘計算機'; sub = '上司・先輩の傾斜配分 & LINE精算文を自動作成'
        chips = @('傾斜配分', '端数の自動調整', 'LINEでそのまま送信') },
-    @{ path = 'ja/lottery'; font = 'Yu Gothic'; badge = '2026 吉日カレンダー'
+    @{ path = 'ja/lottery'; font = 'Yu Gothic'; badge = '2027 吉日カレンダー'
        title = 'ロト6・ロト7予想 & 宝くじ吉日'; sub = '一粒万倍日・天赦日から購入日を選ぶ'
        chips = @('ロト6 / ロト7 番号生成', '吉日カレンダー', '購入吉日ガイド') }
 )

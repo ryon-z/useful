@@ -19,7 +19,7 @@
   <!-- Primary SEO Meta Tags -->
   <title>Powerball &amp; Mega Millions Tax Calculator - California, Texas, Florida 50 States Payout</title>
   <meta name="description" content="Calculate exact Powerball and Mega Millions payouts after mandatory federal 24% withholding, top 37% tax bracket, and 50 state deductions. Compare 30-year annuity vs cash lump sum.">
-  <meta name="keywords" content="powerball payout after taxes california, texas lottery tax 0%, florida lottery tax, mega millions lump sum vs annuity, 50 states lottery tax calculator, powerball tax calculator 2026, GoModo">
+  <meta name="keywords" content="powerball payout after taxes california, texas lottery tax 0%, florida lottery tax, mega millions lump sum vs annuity, 50 states lottery tax calculator, powerball tax calculator 2027, GoModo">
   <meta name="author" content="GoModo">
   <link rel="canonical" href="https://www.gomodo.cloud/en/lottery/">
   <link rel="alternate" hreflang="en" href="https://www.gomodo.cloud/en/lottery/">
@@ -280,7 +280,7 @@
     <section class="text-center space-y-3 max-w-3xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-bold">
         <i class="fa-solid fa-scale-balanced"></i>
-        <span>2026 Federal IRS &amp; 50-State Tax Bracket Updates</span>
+        <span>2027 Federal IRS &amp; 50-State Tax Bracket Updates</span>
       </div>
 
       <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
@@ -462,7 +462,7 @@
               </label>
             </div>
             <p class="text-[10px] text-slate-500">
-              Top 37% federal rate applies to income above $609,350 (Single) / $731,200 (Married).
+              Top 37% federal rate applies to income above $661,375 (Single) / $793,650 (Married).
             </p>
           </div>
 
@@ -675,7 +675,7 @@
             <i class="fa-solid fa-circle-info text-amber-400"></i> The Tax Reality Breakdown:
           </div>
           <p>
-            Any income exceeding <strong>$609,350 (Single)</strong> or <strong>$731,200 (Married Filing Jointly)</strong> falls squarely into the top federal marginal tax bracket of <strong>37%</strong>. Since multimillion-dollar jackpots exceed this threshold almost immediately, the winner is responsible for the full 37% tax rate on the entire prize.
+            Any income exceeding <strong>$661,375 (Single)</strong> or <strong>$793,650 (Married Filing Jointly)</strong> falls squarely into the top federal marginal tax bracket of <strong>37%</strong>. Since multimillion-dollar jackpots exceed this threshold almost immediately, the winner is responsible for the full 37% tax rate on the entire prize.
           </p>
           <p class="text-amber-300 font-semibold">
             Result: On a $500 Million cash lump sum, the lottery withholds $120 Million (24%), but the winner still owes approximately <strong>$65 Million (the remaining 13%)</strong> when filing federal taxes the following April!
@@ -870,7 +870,7 @@
 
       <!-- 4. 저작권 & E-E-A-T 지원 이메일 -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 text-[11px] text-slate-500">
-        <span>© 2026 GoModo. All rights reserved.</span>
+        <span>© 2027 GoModo. All rights reserved.</span>
         <span class="hidden sm:inline">•</span>
         <span>Contact: <a href="mailto:support@gomodo.cloud" class="hover:text-slate-400 underline">support@gomodo.cloud</a></span>
       </div>
@@ -881,50 +881,50 @@
   <!-- Application Logic -->
   <script>
     // State Tax Database (50 States + DC + PR)
-    // Tax year 2026 top rates. Sources: Tax Foundation (Feb 2026) plus 2026 retroactive cuts in AR, GA, SC, UT, WV; MD = Comptroller 2026 withholding guide
-    // shortcut: 2026 only. Update for tax year 2027 (known changes: IN, MS, MT, NE, CO, RI) once official rates are confirmed
+    // Tax year 2027 top rates. Base: Tax Foundation (Feb 2026) plus 2026 retroactive cuts in AR, GA, SC, UT, WV; MD = Comptroller 2026 withholding guide. 2027 changes enacted in CO, HI, IN, MT, NE, NC, RI; ME = 2026 surcharge
+    // shortcut: single top rate per state. GA (4.865%) and SC cuts are conditional and not applied; update if certified in 2027
     const STATE_TAXES = [
       { code: "AL", name: "Alabama", rate: 0.050, note: "No state lottery; 5.0% tax on out-of-state winnings." },
       { code: "AK", name: "Alaska", rate: 0.000, note: "No state income tax (0.0%)." },
       { code: "AZ", name: "Arizona", rate: 0.025, note: "2.5% flat state income tax." },
       { code: "AR", name: "Arkansas", rate: 0.0370, note: "3.7% top state income tax." },
       { code: "CA", name: "California", rate: 0.000, note: "0.0% State Tax! California State Lottery winnings are legally exempt from CA state tax." },
-      { code: "CO", name: "Colorado", rate: 0.044, note: "4.4% flat state income tax." },
+      { code: "CO", name: "Colorado", rate: 0.084, note: "8.4% top rate on income over $1M (graduated 3.7%-8.4% from 2027)." },
       { code: "CT", name: "Connecticut", rate: 0.0699, note: "6.99% top state income tax." },
       { code: "DE", name: "Delaware", rate: 0.000, note: "0.0% State Tax! DE state lottery winnings are exempt from state tax." },
       { code: "DC", name: "District of Columbia", rate: 0.1075, note: "10.75% top district income tax rate." },
       { code: "FL", name: "Florida", rate: 0.000, note: "No state income tax (0.0%)." },
       { code: "GA", name: "Georgia", rate: 0.0499, note: "4.99% flat state income tax." },
-      { code: "HI", name: "Hawaii", rate: 0.110, note: "No state lottery; 11.0% tax on out-of-state winnings." },
+      { code: "HI", name: "Hawaii", rate: 0.130, note: "No state lottery; 13.0% top rate on out-of-state winnings." },
       { code: "ID", name: "Idaho", rate: 0.0530, note: "5.3% flat state income tax." },
       { code: "IL", name: "Illinois", rate: 0.0495, note: "4.95% flat state income tax." },
-      { code: "IN", name: "Indiana", rate: 0.0295, note: "2.95% flat state tax (county taxes may apply)." },
+      { code: "IN", name: "Indiana", rate: 0.0290, note: "2.9% flat state tax (county taxes may apply)." },
       { code: "IA", name: "Iowa", rate: 0.038, note: "3.8% flat state income tax." },
       { code: "KS", name: "Kansas", rate: 0.0558, note: "5.58% top state income tax." },
       { code: "KY", name: "Kentucky", rate: 0.0350, note: "3.5% flat state income tax." },
       { code: "LA", name: "Louisiana", rate: 0.0300, note: "3.0% flat state income tax." },
-      { code: "ME", name: "Maine", rate: 0.0715, note: "7.15% top state income tax." },
+      { code: "ME", name: "Maine", rate: 0.0915, note: "9.15% (7.15% + 2.0% surcharge on income over $1M)." },
       { code: "MD", name: "Maryland", rate: 0.0950, note: "9.5% state withholding for MD residents (8.75% for non-residents)." },
       { code: "MA", name: "Massachusetts", rate: 0.090, note: "9.0% (5.0% base + 4.0% surtax on income over $1M)." },
       { code: "MI", name: "Michigan", rate: 0.0425, note: "4.25% flat state income tax." },
       { code: "MN", name: "Minnesota", rate: 0.0985, note: "9.85% top state income tax." },
       { code: "MS", name: "Mississippi", rate: 0.030, note: "3.0% state tax rate." },
       { code: "MO", name: "Missouri", rate: 0.0470, note: "4.7% top state income tax." },
-      { code: "MT", name: "Montana", rate: 0.0565, note: "5.65% top state income tax." },
-      { code: "NE", name: "Nebraska", rate: 0.0455, note: "4.55% top state income tax." },
+      { code: "MT", name: "Montana", rate: 0.0540, note: "5.4% top state income tax." },
+      { code: "NE", name: "Nebraska", rate: 0.0399, note: "3.99% top state income tax." },
       { code: "NV", name: "Nevada", rate: 0.000, note: "No state income tax (0.0%)." },
       { code: "NH", name: "New Hampshire", rate: 0.000, note: "No state lottery tax on prizes (0.0%)." },
       { code: "NJ", name: "New Jersey", rate: 0.1075, note: "10.75% top state bracket for income over $1M." },
       { code: "NM", name: "New Mexico", rate: 0.059, note: "5.9% top state income tax." },
       { code: "NY", name: "New York", rate: 0.109, note: "10.9% top state rate (NYC residents pay additional 3.876%)." },
-      { code: "NC", name: "North Carolina", rate: 0.0399, note: "3.99% flat state income tax." },
+      { code: "NC", name: "North Carolina", rate: 0.0349, note: "3.49% flat state income tax." },
       { code: "ND", name: "North Dakota", rate: 0.025, note: "2.5% flat state income tax." },
       { code: "OH", name: "Ohio", rate: 0.0275, note: "2.75% flat state income tax." },
       { code: "OK", name: "Oklahoma", rate: 0.0450, note: "4.5% top state income tax." },
       { code: "OR", name: "Oregon", rate: 0.099, note: "9.9% top state tax rate." },
       { code: "PA", name: "Pennsylvania", rate: 0.000, note: "0.0% State Tax! PA state lottery prizes are exempt from state income tax." },
       { code: "PR", name: "Puerto Rico", rate: 0.000, note: "0.0% for resident winners on PR lottery." },
-      { code: "RI", name: "Rhode Island", rate: 0.0599, note: "5.99% top state income tax." },
+      { code: "RI", name: "Rhode Island", rate: 0.0699, note: "6.99% (5.99% + 1.0% surtax on income over $1M)." },
       { code: "SC", name: "South Carolina", rate: 0.0521, note: "5.21% top state income tax." },
       { code: "SD", name: "South Dakota", rate: 0.000, note: "No state income tax (0.0%)." },
       { code: "TN", name: "Tennessee", rate: 0.000, note: "No state income tax (0.0%)." },
